@@ -41,6 +41,8 @@ mlflow ui --backend-store-uri sqlite:///mlflow.db
 
 ## Resultados
 
+<img width="1920" height="722" alt="RAG lupa" src="https://github.com/user-attachments/assets/d6023d79-1245-499c-8155-2f0ef1813684" />
+
 Ollama en local (`llama3.2` + `bge-m3`). No son los modelos de OpenAI del chatbot.
 
 | Config (chunk/overlap/k) | Acierto | Recuperación |
@@ -49,6 +51,8 @@ Ollama en local (`llama3.2` + `bge-m3`). No son los modelos de OpenAI del chatbo
 | pequenos_k8 (300/50/8) | 0,773 | 0,938 |
 | medianos_k2 (600/100/2) | 0,682 | 0,938 |
 | pequenos (300/50/4) | 0,682 | 0,812 |
+
+<img width="1920" height="551" alt="RAG LUP4" src="https://github.com/user-attachments/assets/1fe77214-adb9-46aa-830f-d79fc0b57345" />
 
 Con la configuración actual:
 
