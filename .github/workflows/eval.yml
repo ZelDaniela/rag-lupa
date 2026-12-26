@@ -19,5 +19,5 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
           if [ -n "$OPENAI_API_KEY" ]; then
-            python lupa.py --bot ../bot --configs actual --min-acierto 0.6
+            python lupa.py --proveedor openai --bot ../bot --configs actual --min-acierto 0.6
           fi

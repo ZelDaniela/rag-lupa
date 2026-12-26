@@ -3,3 +3,4 @@ pandas
 streamlit==1.45.1
 python-dotenv
 pytest
+langchain-ollama==0.2.3

@@ -15,11 +15,11 @@ except FileNotFoundError:
 res = resume(df)
 st.subheader("Comparativa de configuraciones")
 st.dataframe(res, use_container_width=True)
-st.bar_chart(res[["acierto", "recuperado", "fiel"]], stack=False)
+st.bar_chart(res[["acierto", "recuperado"]], stack=False)
 
 st.subheader("Lupa sobre los fallos")
 config = st.selectbox("Configuración", df.config.unique())
-fallos = df[(df.config == config) & (~df.acierto | ~df.fiel)]
+fallos = df[(df.config == config) & ~df.acierto]
 st.caption(f"{len(fallos)} preguntas para revisar")
 for _, f in fallos.iterrows():
     with st.expander(f"[{f.tipo}] {f.pregunta}"):
